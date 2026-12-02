@@ -51,7 +51,7 @@
     <h1>Katalog produktů</h1>
     <p class="text-muted">Všech 60 produktů. Můžeš vyhledávat, řadit kliknutím na sloupec a listovat stránkami.</p>
 
-    <table id="tabulka" class="table table-striped table-hover">
+    <table id="tabulka" class="table table-hover align-middle">
       <thead>
         <tr><th>Kód</th><th>Název</th><th>Kategorie</th><th>Barva</th><th>Velikosti</th><th>Cena</th><th>Dostupnost</th></tr>
       </thead>
@@ -180,12 +180,49 @@
   <script src="datatables/dataTables.bootstrap5.min.js"></script>
   <script>
     new DataTable('#tabulka', {
+      autoWidth: false,
       language: {
         search: 'Hledat:',
         lengthMenu: 'Zobrazit _MENU_ záznamů',
         info: 'Záznamy _START_ až _END_ z _TOTAL_',
         zeroRecords: 'Nic nenalezeno'
-      }
+      },
+      columnDefs: [
+        { targets: 0, className: 'd-none d-sm-table-cell kod' },
+        { targets: 1, className: 'nazev' },
+        {
+          targets: 2,
+          className: 'd-none d-md-table-cell',
+          render: function (data, type) {
+            if (type !== 'display') return data;
+            return '<span class="kategorie">' + data + '</span>';
+          }
+        },
+        {
+          targets: 3,
+          className: 'd-none d-lg-table-cell',
+          render: function (data, type) {
+            if (type !== 'display') return data;
+            const colors = {
+              'béžová': '#d9c3a5', 'bílá': '#ffffff', 'hnědá': '#7a4b2a', 'modrá': '#3b5b92',
+              'zelená': '#4f7a4a', 'černá': '#222222', 'červená': '#9b3b3b', 'šedá': '#9a9a9a'
+            };
+            return '<span class="barva" style="background:' + colors[data] + '"></span>' + data;
+          }
+        },
+        { targets: 4, className: 'd-none d-md-table-cell velikost' },
+        { targets: 5, className: 'text-end text-nowrap cena' },
+        {
+          targets: 6,
+          render: function (data, type) {
+            if (type !== 'display') return data;
+            let color = 'stav-skladem';
+            if (data === 'Poslední kusy') color = 'stav-posledni';
+            if (data === 'Vyprodáno') color = 'stav-vyprodano';
+            return '<span class="badge rounded-pill ' + color + '">' + data + '</span>';
+          }
+        }
+      ]
     });
   </script>
 </body>

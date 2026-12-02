@@ -236,9 +236,104 @@ a {
   border-top: 3px solid var(--akcent);
 }
 
+#tabulka {
+  width: 100% !important;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
 #tabulka thead th {
   background: var(--hlavni);
   color: white;
+  font-weight: 600;
+  white-space: nowrap;
+  padding: 14px 12px;
+  border: 0;
+}
+
+#tabulka tbody td {
+  padding: 16px 12px;
+  border-bottom: 1px solid #f0e6e2;
+  transition: background-color 0.2s;
+}
+
+#tabulka tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+#tabulka tbody tr:hover td {
+  background-color: var(--pozadi);
+}
+
+#tabulka tbody tr:hover .nazev {
+  color: var(--akcent);
+}
+
+#tabulka {
+  --dt-row-hover: 255, 255, 255;
+}
+
+#tabulka tbody .kod,
+#tabulka tbody .velikost {
+  color: #999;
+  font-size: 0.85rem;
+}
+
+#tabulka tbody .nazev {
+  font-weight: 600;
+}
+
+#tabulka tbody .cena {
+  font-weight: 600;
+  color: var(--hlavni);
+}
+
+#tabulka .kategorie {
+  background: var(--pozadi);
+  color: var(--akcent);
+  border-radius: 50px;
+  padding: 4px 12px;
+  font-size: 0.85rem;
+}
+
+/* barvy stitku dostupnosti v katalogu */
+#tabulka .stav-skladem {
+  background: #e4ebdd;
+  color: #4a6340;
+}
+
+#tabulka .stav-posledni {
+  background: #f6e3cc;
+  color: #9a5a1c;
+}
+
+#tabulka .stav-vyprodano {
+  background: #ece8e6;
+  color: #8a8380;
+}
+
+#tabulka .barva {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+  margin-right: 6px;
+  vertical-align: -1px;
+}
+
+.dt-search input,
+.dt-length select {
+  border-radius: 50px;
+}
+
+.dt-paging .page-link {
+  border: 0;
+  border-radius: 50% !important;
+  margin: 0 2px;
 }
 
 .pagination {
@@ -274,4 +369,27 @@ a {
 
 body > section:last-of-type {
   padding-bottom: 3rem;
+}
+
+.dt-layout-table > div {
+  overflow-x: auto;
+}
+
+@media (max-width: 767px) {
+  .category img {
+    height: 300px;
+  }
+  .nav-tabs .nav-link {
+    padding: 8px 10px;
+    font-size: 0.9rem;
+  }
+}
+
+/* tlacitko Do kosiku na mobilu doprostred */
+@media (max-width: 767px) {
+  .card .pridat {
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+  }
 }
