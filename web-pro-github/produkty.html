@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog | ANCORA</title>
+  <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="bootstrap-icons-1.13.1/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="datatables/dataTables.bootstrap5.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="top-bar text-center small py-1">
+    <i class="bi bi-truck"></i> Doprava zdarma od 1 500 Kč
+  </div>
+
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><img src="img/logo.png" alt="ANCORA" class="logo"></a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Domů</a></li>
+          <li class="nav-item"><a class="nav-link" href="zeny.html">Ženy</a></li>
+          <li class="nav-item"><a class="nav-link" href="muzi.html">Muži</a></li>
+          <li class="nav-item"><a class="nav-link" href="boty.html">Boty</a></li>
+          <li class="nav-item"><a class="nav-link active" href="produkty.html">Katalog</a></li>
+          <li class="nav-item"><a class="nav-link" href="o-nas.html">O nás</a></li>
+          <li class="nav-item"><a class="nav-link" href="kontakt.html">Kontakt</a></li>
+        </ul>
+        <button type="button" class="btn btn-dark btn-sm" data-bs-toggle="modal" data-bs-target="#kosik">
+          <i class="bi bi-bag"></i> Košík <span id="pocet" class="badge rounded-pill bg-light text-dark" hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mt-3">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Úvod</a></li>
+        <li class="breadcrumb-item active">Katalog</li>
+      </ol>
+    </nav>
+  </div>
+
+  <section class="container">
+    <h1>Katalog produktů</h1>
+    <p class="text-muted">Všech 60 produktů. Můžeš vyhledávat, řadit kliknutím na sloupec a listovat stránkami.</p>
+
+    <table id="tabulka" class="table table-striped table-hover">
+      <thead>
+        <tr><th>Kód</th><th>Název</th><th>Kategorie</th><th>Barva</th><th>Velikosti</th><th>Cena</th><th>Dostupnost</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1001</td><td>Lněná košile</td><td>Ženy</td><td>béžová</td><td>XS–XL</td><td>1880 Kč</td><td>Vyprodáno</td></tr>
+        <tr><td>1002</td><td>Pletený svetr</td><td>Ženy</td><td>červená</td><td>XS–XL</td><td>2680 Kč</td><td>Vyprodáno</td></tr>
+        <tr><td>1003</td><td>Trenčkot</td><td>Ženy</td><td>černá</td><td>XS–XL</td><td>780 Kč</td><td>Vyprodáno</td></tr>
+        <tr><td>1004</td><td>Midi šaty</td><td>Ženy</td><td>šedá</td><td>XS–XL</td><td>3380 Kč</td><td>Skladem</td></tr>
+        <tr><td>1005</td><td>Džíny Wide Leg</td><td>Ženy</td><td>červená</td><td>XS–XL</td><td>1580 Kč</td><td>Poslední kusy</td></tr>
+        <tr><td>1006</td><td>Vlněný kabát</td><td>Ženy</td><td>šedá</td><td>XS–XL</td><td>2880 Kč</td><td>Skladem</td></tr>
+        <tr><td>1007</td><td>Body</td><td>Ženy</td><td>modrá</td><td>XS–XL</td><td>1280 Kč</td><td>Vyprodáno</td></tr>
+        <tr><td>1008</td><td>Plisovaná sukně</td><td>Ženy</td><td>béžová</td><td>XS–XL</td><td>380 Kč</td><td>Skladem</td></tr>
+        <tr><td>1009</td><td>Mikina Crop</td><td>Ženy</td><td>černá</td><td>XS–XL</td><td>580 Kč</td><td>Skladem</td></tr>
+        <tr><td>1010</td><td>Oblekové kalhoty</td><td>Ženy</td><td>modrá</td><td>XS–XL</td><td>2080 Kč</td><td>Poslední kusy</td></tr>
+        <tr><td>1011</td><td>Halenka</td><td>Ženy</td><td>červená</td><td>XS–XL</td><td>3080 Kč</td><td>Poslední kusy</td></tr>
+        <tr><td>1012</td><td>Kardigan</td><td>Ženy</td><td>bílá</td><td>XS–XL</td><td>1180 Kč</td><td>Skladem</td></tr>
+        <tr><td>1013</td><td>Legíny</td><td>Ženy</td><td>červená</td><td>XS–XL</td><td>580 Kč</td><td>Skladem</td></tr>
+        <tr><td>1014</td><td>Košilové šaty</td><td>Ženy</td><td>modrá</td><td>XS–XL</td><td>1680 Kč</td><td>Skladem</td></tr>
+        <tr><td>1015</td><td>Péřová bunda</td><td>Ženy</td><td>modrá</td><td>XS–XL</td><td>2280 Kč</td><td>Poslední kusy</td></tr>
+        <tr><td>1016</td><td>Džíny Straight</td><td>Muži</td><td>modrá</td><td>XS–XL</td><td>2580 Kč</td><td>Vyprodáno</td></tr>
+        <tr><td>1017</td><td>Mikina Basic</td><td>Muži</td><td>černá</td><td>XS–XL</td><td>1780 Kč</td><td>Skladem</td></tr>
+        <tr><td>1018</td><td>Bunda Bomber</td><td>Muži</td><td>béžová</td><td>XS–XL</td><td>2080 Kč</td><td>Vyprodáno</td></tr>
+        <tr><td>1019</td><td>Oxford košile</td><td>Muži</td><td>bílá</td><td>XS–XL</td><td>2380 Kč</td><td>Vyprodáno</td></tr>
+        <tr><td>1020</td><td>Chino kalhoty</td><td>Muži</td><td>hnědá</td><td>XS–XL</td><td>1680 Kč</td><td>Vyprodáno</td></tr>
+        <tr><td>1021</td><td>Svetr Merino</td><td>Muži</td><td>bílá</td><td>XS–XL</td><td>2180 Kč</td><td>Skladem</td></tr>
+        <tr><td>1022</td><td>Polokošile</td><td>Muži</td><td>bílá</td><td>XS–XL</td><td>3380 Kč</td><td>Poslední kusy</td></tr>
+        <tr><td>1023</td><td>Parka Winter</td><td>Muži</td><td>modrá</td><td>XS–XL</td><td>2580 Kč</td><td>Skladem</td></tr>
+        <tr><td>1024</td><td>Tričko Basic</td><td>Muži</td><td>hnědá</td><td>XS–XL</td><td>1280 Kč</td><td>Skladem</td></tr>
+        <tr><td>1025</td><td>Flanelová košile</td><td>Muži</td><td>bílá</td><td>XS–XL</td><td>3080 Kč</td><td>Poslední kusy</td></tr>
+        <tr><td>1026</td><td>Tepláky</td><td>Muži</td><td>černá</td><td>XS–XL</td><td>580 Kč</td><td>Vyprodáno</td></tr>
+        <tr><td>1027</td><td>Sako</td><td>Muži</td><td>zelená</td><td>XS–XL</td><td>2780 Kč</td><td>Vyprodáno</td></tr>
+        <tr><td>1028</td><td>Vesta</td><td>Muži</td><td>šedá</td><td>XS–XL</td><td>2080 Kč</td><td>Vyprodáno</td></tr>
+        <tr><td>1029</td><td>Kraťasy</td><td>Muži</td><td>černá</td><td>XS–XL</td><td>580 Kč</td><td>Skladem</td></tr>
+        <tr><td>1030</td><td>Rolák</td><td>Muži</td><td>černá</td><td>XS–XL</td><td>780 Kč</td><td>Skladem</td></tr>
+        <tr><td>1031</td><td>Tenisky Urban</td><td>Boty</td><td>hnědá</td><td>36–46</td><td>1580 Kč</td><td>Poslední kusy</td></tr>
+        <tr><td>1032</td><td>Chelsea boty</td><td>Boty</td><td>černá</td><td>36–46</td><td>1980 Kč</td><td>Skladem</td></tr>
+        <tr><td>1033</td><td>Běžecké boty</td><td>Boty</td><td>zelená</td><td>36–46</td><td>2480 Kč</td><td>Skladem</td></tr>
+        <tr><td>1034</td><td>Barefoot tenisky</td><td>Boty</td><td>modrá</td><td>36–46</td><td>1180 Kč</td><td>Poslední kusy</td></tr>
+        <tr><td>1035</td><td>Mokasíny</td><td>Boty</td><td>modrá</td><td>36–46</td><td>3280 Kč</td><td>Vyprodáno</td></tr>
+        <tr><td>1036</td><td>Zimní boty</td><td>Boty</td><td>hnědá</td><td>36–46</td><td>980 Kč</td><td>Vyprodáno</td></tr>
+        <tr><td>1037</td><td>Tenisky High-Top</td><td>Boty</td><td>hnědá</td><td>36–46</td><td>3080 Kč</td><td>Skladem</td></tr>
+        <tr><td>1038</td><td>Sandály</td><td>Boty</td><td>hnědá</td><td>36–46</td><td>3080 Kč</td><td>Skladem</td></tr>
+        <tr><td>1039</td><td>Polobotky Derby</td><td>Boty</td><td>modrá</td><td>36–46</td><td>2480 Kč</td><td>Skladem</td></tr>
+        <tr><td>1040</td><td>Gumáky</td><td>Boty</td><td>modrá</td><td>36–46</td><td>2380 Kč</td><td>Skladem</td></tr>
+        <tr><td>1041</td><td>Espadrilky</td><td>Boty</td><td>zelená</td><td>36–46</td><td>1180 Kč</td><td>Skladem</td></tr>
+        <tr><td>1042</td><td>Pantofle</td><td>Boty</td><td>zelená</td><td>36–46</td><td>3280 Kč</td><td>Skladem</td></tr>
+        <tr><td>1043</td><td>Turistické boty</td><td>Boty</td><td>černá</td><td>36–46</td><td>2080 Kč</td><td>Poslední kusy</td></tr>
+        <tr><td>1044</td><td>Baleríny</td><td>Boty</td><td>zelená</td><td>36–46</td><td>680 Kč</td><td>Skladem</td></tr>
+        <tr><td>1045</td><td>Kozačky</td><td>Boty</td><td>hnědá</td><td>36–46</td><td>1980 Kč</td><td>Poslední kusy</td></tr>
+        <tr><td>1046</td><td>Batoh City</td><td>Doplňky</td><td>zelená</td><td>UNI</td><td>2380 Kč</td><td>Skladem</td></tr>
+        <tr><td>1047</td><td>Šála</td><td>Doplňky</td><td>zelená</td><td>UNI</td><td>1480 Kč</td><td>Skladem</td></tr>
+        <tr><td>1048</td><td>Kabelka Mini</td><td>Doplňky</td><td>modrá</td><td>UNI</td><td>1980 Kč</td><td>Skladem</td></tr>
+        <tr><td>1049</td><td>Čepice</td><td>Doplňky</td><td>béžová</td><td>UNI</td><td>980 Kč</td><td>Skladem</td></tr>
+        <tr><td>1050</td><td>Pásek</td><td>Doplňky</td><td>šedá</td><td>UNI</td><td>2280 Kč</td><td>Vyprodáno</td></tr>
+        <tr><td>1051</td><td>Ponožky</td><td>Doplňky</td><td>zelená</td><td>UNI</td><td>2080 Kč</td><td>Skladem</td></tr>
+        <tr><td>1052</td><td>Rukavice</td><td>Doplňky</td><td>bílá</td><td>UNI</td><td>1480 Kč</td><td>Poslední kusy</td></tr>
+        <tr><td>1053</td><td>Kšiltovka</td><td>Doplňky</td><td>zelená</td><td>UNI</td><td>980 Kč</td><td>Vyprodáno</td></tr>
+        <tr><td>1054</td><td>Taška Tote</td><td>Doplňky</td><td>červená</td><td>UNI</td><td>2480 Kč</td><td>Skladem</td></tr>
+        <tr><td>1055</td><td>Peněženka</td><td>Doplňky</td><td>zelená</td><td>UNI</td><td>1380 Kč</td><td>Skladem</td></tr>
+        <tr><td>1056</td><td>Sluneční brýle</td><td>Doplňky</td><td>červená</td><td>UNI</td><td>1680 Kč</td><td>Vyprodáno</td></tr>
+        <tr><td>1057</td><td>Ledvinka</td><td>Doplňky</td><td>bílá</td><td>UNI</td><td>2080 Kč</td><td>Skladem</td></tr>
+        <tr><td>1058</td><td>Šátek</td><td>Doplňky</td><td>šedá</td><td>UNI</td><td>580 Kč</td><td>Vyprodáno</td></tr>
+        <tr><td>1059</td><td>Hodinky</td><td>Doplňky</td><td>béžová</td><td>UNI</td><td>2380 Kč</td><td>Vyprodáno</td></tr>
+        <tr><td>1060</td><td>Deštník</td><td>Doplňky</td><td>bílá</td><td>UNI</td><td>2080 Kč</td><td>Skladem</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <footer class="footer bg-dark text-white-50 pt-5 pb-3 mt-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <img src="img/logo-bila.png" alt="ANCORA" class="logo mb-3">
+          <p>Oblečení a boty pro každý den. Kvalitní materiály a jednoduché střihy.</p>
+          <a href="#" class="me-3"><i class="bi bi-instagram fs-4"></i></a>
+          <a href="#" class="me-3"><i class="bi bi-facebook fs-4"></i></a>
+          <a href="#"><i class="bi bi-tiktok fs-4"></i></a>
+        </div>
+        <div class="col-6 col-md-4">
+          <h3 class="h6 text-white text-uppercase">Menu</h3>
+          <ul class="list-unstyled">
+            <li><a href="index.html">Domů</a></li>
+            <li><a href="zeny.html">Ženy</a></li>
+            <li><a href="muzi.html">Muži</a></li>
+            <li><a href="boty.html">Boty</a></li>
+            <li><a href="produkty.html">Katalog</a></li>
+            <li><a href="o-nas.html">O nás</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4">
+          <h3 class="h6 text-white text-uppercase">Kontakt</h3>
+          <ul class="list-unstyled">
+            <li><i class="bi bi-geo-alt"></i> Kounicova 2, Brno</li>
+            <li><i class="bi bi-telephone"></i> +420 777 123 456</li>
+            <li><i class="bi bi-envelope"></i> info@ancora.cz</li>
+            <li><i class="bi bi-clock"></i> Po-Pá 9-18</li>
+          </ul>
+        </div>
+      </div>
+      <hr class="border-secondary">
+      <p class="text-center small mb-0">&copy; 2026 ANCORA</p>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="kosik" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5"><i class="bi bi-bag"></i> Košík</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body" id="kosik-obsah"></div>
+        <div class="modal-footer justify-content-center">
+          <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Pokračovat v nákupu <i class="bi bi-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/kosik.js"></script>
+  <script src="datatables/jquery.min.js"></script>
+  <script src="datatables/dataTables.min.js"></script>
+  <script src="datatables/dataTables.bootstrap5.min.js"></script>
+  <script>
+    new DataTable('#tabulka', {
+      language: {
+        search: 'Hledat:',
+        lengthMenu: 'Zobrazit _MENU_ záznamů',
+        info: 'Záznamy _START_ až _END_ z _TOTAL_',
+        zeroRecords: 'Nic nenalezeno'
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt | ANCORA</title>
+  <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="bootstrap-icons-1.13.1/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="top-bar text-center small py-1">
+    <i class="bi bi-truck"></i> Doprava zdarma od 1 500 Kč
+  </div>
+
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><img src="img/logo.png" alt="ANCORA" class="logo"></a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Domů</a></li>
+          <li class="nav-item"><a class="nav-link" href="zeny.html">Ženy</a></li>
+          <li class="nav-item"><a class="nav-link" href="muzi.html">Muži</a></li>
+          <li class="nav-item"><a class="nav-link" href="boty.html">Boty</a></li>
+          <li class="nav-item"><a class="nav-link" href="produkty.html">Katalog</a></li>
+          <li class="nav-item"><a class="nav-link" href="o-nas.html">O nás</a></li>
+          <li class="nav-item"><a class="nav-link active" href="kontakt.html">Kontakt</a></li>
+        </ul>
+        <button type="button" class="btn btn-dark btn-sm" data-bs-toggle="modal" data-bs-target="#kosik">
+          <i class="bi bi-bag"></i> Košík <span id="pocet" class="badge rounded-pill bg-light text-dark" hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mt-3">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Úvod</a></li>
+        <li class="breadcrumb-item active">Kontakt</li>
+      </ol>
+    </nav>
+  </div>
+
+  <section class="container">
+    <h1>Kontakt</h1>
+    <p class="text-muted">Máš dotaz k objednávce nebo velikosti? Napiš nám.</p>
+
+    <div class="row g-5 mt-1">
+      <div class="col-lg-8">
+        <form>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="jmeno" class="form-label">Jméno</label>
+              <input type="text" class="form-control" id="jmeno" placeholder="Jana" required>
+            </div>
+            <div class="col-md-6">
+              <label for="prijmeni" class="form-label">Příjmení</label>
+              <input type="text" class="form-control" id="prijmeni" placeholder="Nováková" required>
+            </div>
+            <div class="col-md-6">
+              <label for="email" class="form-label">E-mail</label>
+              <div class="input-group">
+                <span class="input-group-text">@</span>
+                <input type="email" class="form-control" id="email" placeholder="jana@email.cz" required>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <label for="telefon" class="form-label">Telefon</label>
+              <div class="input-group">
+                <span class="input-group-text">+420</span>
+                <input type="tel" class="form-control" id="telefon" placeholder="777 123 456">
+              </div>
+            </div>
+            <div class="col-md-6">
+              <label for="tema" class="form-label">Téma</label>
+              <select class="form-select" id="tema">
+                <option>Stav objednávky</option>
+                <option>Velikost a střih</option>
+                <option>Vrácení zboží</option>
+                <option>Reklamace</option>
+                <option>Jiné</option>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label for="objednavka" class="form-label">Číslo objednávky</label>
+              <div class="input-group">
+                <span class="input-group-text">#</span>
+                <input type="text" class="form-control" id="objednavka" placeholder="2026001">
+              </div>
+              <div class="form-text">Najdeš ho v potvrzovacím e-mailu.</div>
+            </div>
+            <div class="col-12">
+              <label class="form-label d-block">Kategorie</label>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="checkbox" id="k1">
+                <label class="form-check-label" for="k1">Ženy</label>
+              </div>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="checkbox" id="k2">
+                <label class="form-check-label" for="k2">Muži</label>
+              </div>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="checkbox" id="k3">
+                <label class="form-check-label" for="k3">Boty</label>
+              </div>
+            </div>
+            <div class="col-12">
+              <label for="zprava" class="form-label">Zpráva</label>
+              <textarea class="form-control" id="zprava" rows="5" required></textarea>
+            </div>
+            <div class="col-12">
+              <label class="form-label d-block">Jak ti máme odpovědět?</label>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="odpoved" id="o1" checked>
+                <label class="form-check-label" for="o1">E-mailem</label>
+              </div>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="odpoved" id="o2">
+                <label class="form-check-label" for="o2">Telefonicky</label>
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="newsletter">
+                <label class="form-check-label" for="newsletter">Chci odebírat newsletter</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="souhlas" required>
+                <label class="form-check-label" for="souhlas">Souhlasím se zpracováním osobních údajů</label>
+              </div>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn btn-dark"><i class="bi bi-floppy"></i> Uložit</button>
+              <button type="reset" class="btn btn-outline-secondary">Vymazat</button>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="bg-light p-4">
+          <h2 class="h5">Zákaznická péče</h2>
+          <p><i class="bi bi-telephone"></i> +420 777 123 456</p>
+          <p><i class="bi bi-envelope"></i> info@ancora.cz</p>
+          <p><i class="bi bi-geo-alt"></i> Kounicova 2, Brno</p>
+          <p class="mb-0"><i class="bi bi-clock"></i> Po-Pá 9-18</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer bg-dark text-white-50 pt-5 pb-3 mt-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <img src="img/logo-bila.png" alt="ANCORA" class="logo mb-3">
+          <p>Oblečení a boty pro každý den. Kvalitní materiály a jednoduché střihy.</p>
+          <a href="#" class="me-3"><i class="bi bi-instagram fs-4"></i></a>
+          <a href="#" class="me-3"><i class="bi bi-facebook fs-4"></i></a>
+          <a href="#"><i class="bi bi-tiktok fs-4"></i></a>
+        </div>
+        <div class="col-6 col-md-4">
+          <h3 class="h6 text-white text-uppercase">Menu</h3>
+          <ul class="list-unstyled">
+            <li><a href="index.html">Domů</a></li>
+            <li><a href="zeny.html">Ženy</a></li>
+            <li><a href="muzi.html">Muži</a></li>
+            <li><a href="boty.html">Boty</a></li>
+            <li><a href="produkty.html">Katalog</a></li>
+            <li><a href="o-nas.html">O nás</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4">
+          <h3 class="h6 text-white text-uppercase">Kontakt</h3>
+          <ul class="list-unstyled">
+            <li><i class="bi bi-geo-alt"></i> Kounicova 2, Brno</li>
+            <li><i class="bi bi-telephone"></i> +420 777 123 456</li>
+            <li><i class="bi bi-envelope"></i> info@ancora.cz</li>
+            <li><i class="bi bi-clock"></i> Po-Pá 9-18</li>
+          </ul>
+        </div>
+      </div>
+      <hr class="border-secondary">
+      <p class="text-center small mb-0">&copy; 2026 ANCORA</p>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="kosik" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5"><i class="bi bi-bag"></i> Košík</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body" id="kosik-obsah"></div>
+        <div class="modal-footer justify-content-center">
+          <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Pokračovat v nákupu <i class="bi bi-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/kosik.js"></script>
+</body>
+</html>
