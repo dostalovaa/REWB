@@ -1,7 +1,7 @@
 # ANCORA – e-shop s oblečením a botami
 
-Semestrální projekt do předmětu **Responzivní webové stránky (7REWB)**.
-Responzivní web malého e-shopu s dámským a pánským oblečením a botami, postavený na Bootstrapu 5.
+Semestrální projekt s využitím Bootstrap.
+Responzivní web malého e-shopu s dámským a pánským oblečením a botami.
 
 Online: https://dostalovaa.github.io/REWB/
 
