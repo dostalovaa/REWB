@@ -31,7 +31,7 @@
           <li class="nav-item"><a class="nav-link" href="kontakt.html">Kontakt</a></li>
         </ul>
         <button type="button" class="btn btn-dark btn-sm" data-bs-toggle="modal" data-bs-target="#kosik">
-          <i class="bi bi-bag"></i> Košík
+          <i class="bi bi-bag"></i> Košík <span id="pocet" class="badge rounded-pill bg-light text-dark" hidden>0</span>
         </button>
       </div>
     </div>
@@ -146,11 +146,7 @@
           <h2 class="modal-title h5"><i class="bi bi-bag"></i> Košík</h2>
           <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
         </div>
-        <div class="modal-body text-center py-5">
-          <i class="bi bi-bag fs-1 text-muted"></i>
-          <p class="fw-bold mt-3 mb-1">Tvůj košík je prázdný</p>
-          <p class="text-muted small mb-0">Vyber si něco z naší nabídky.</p>
-        </div>
+        <div class="modal-body" id="kosik-obsah"></div>
         <div class="modal-footer justify-content-center">
           <a href="kosik.html" class="btn btn-outline-dark"><i class="bi bi-bag"></i> Přejít do košíku</a>
           <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Pokračovat v nákupu <i class="bi bi-arrow-right"></i></button>
@@ -160,5 +156,6 @@
   </div>
 
   <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/kosik.js"></script>
 </body>
 </html>
